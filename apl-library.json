@@ -1,0 +1,20 @@
+{
+  "name": "padam",
+  "package": "padam-nocturne",
+  "version": "1.0.0",
+  "title": "مكتبة padam للغة APL",
+  "description": "مكتبة padam للغة APL. كلمات عربية للغة APL تلف حزمة padam.",
+  "entry": "padam_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "padam-nocturne"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "padam"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-padam"
+}
